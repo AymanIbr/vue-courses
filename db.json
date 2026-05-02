@@ -1,0 +1,48 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Vue 3 Fundamentals",
+      "price": 9.99,
+      "description": "Learn Vue 3 from scratch and build amazing web applications with this comprehensive course.",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Vue 3 Composition API",
+      "price": 14.99,
+      "description": "Master the Composition API in Vue 3 and take your Vue skills to the next level.",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Vue Router",
+      "price": 12.99,
+      "description": "Learn how to implement routing in your Vue applications using Vue Router.",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "title": "Vuex for State Management",
+      "price": 19.99,
+      "description": "Manage state effectively in your Vue applications with Vuex.",
+      "status": "pending"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "title": "Vue 3 Fundamentals",
+      "price": 9.99,
+      "description": "Learn Vue 3 from scratch and build amazing web applications with this comprehensive course.",
+      "status": "confirmed"
+    },
+    {
+      "id": 3,
+      "title": "Vue Router",
+      "price": 12.99,
+      "description": "Learn how to implement routing in your Vue applications using Vue Router.",
+      "status": "confirmed"
+    }
+  ]
+}
